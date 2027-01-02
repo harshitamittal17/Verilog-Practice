@@ -1,6 +1,5 @@
 
 module half_adder_tb;
-
 reg a, b;
 wire sum, carry;
 
@@ -13,14 +12,11 @@ half_adder_gate uut (
 );
 
 initial begin
-    $monitor("A=%b B=%b | Sum=%b Carry=%b", a, b, sum, carry);
-
-    a=0; b=0;
-    #10 a=0; b=1;
-    #10 a=1; b=0;
-    #10 a=1; b=1;
-
-    #10 $finish;
+    $monitor("A=%b B=%b Sum=%b Carry=%b", a, b, sum, carry);
+    a=0; b=0; #10;
+    a=0; b=1; #10;
+    a=1; b=0; #10;
+    a=1; b=1; #10;
+    $finish;
 end
-
 endmodule

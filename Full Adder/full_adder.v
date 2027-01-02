@@ -1,3 +1,5 @@
+//Abstraction: Data Flow
+
 module full_adder(
 input a, b, Cin, 
 output sum, Cout
